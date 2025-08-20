@@ -12,7 +12,7 @@ app.use(express.json());
 app.set('view engine', 'ejs');
 
 // database connection
-const dbURI = 'mongodb+srv://rotcivbrito:xhDoHPPwvLiDwfQo@cluster0.d7ejfxh.mongodb.net/';
+const dbURI = 'mongodb+srv://rotcivbrito:xhDoHPPwvLiDwfQo@cluster0.d7ejfxh.mongodb.net/jwt-node';
 mongoose.connect(dbURI, { useNewUrlParser: true, useUnifiedTopology: true, useCreateIndex:true })
   .then((result) => app.listen(3000))
   .catch((err) => console.log(err));
